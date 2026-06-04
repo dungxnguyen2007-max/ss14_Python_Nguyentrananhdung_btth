@@ -115,6 +115,4 @@ def main():
         else:
             print("Lựa chọn không hợp lệ! Vui lòng chọn lại từ 1 đến 5.")
 
-# Chạy chương trình
-if __name__ == "__main__":
-    main()
+
